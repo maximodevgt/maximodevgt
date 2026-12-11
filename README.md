@@ -1,116 +1,89 @@
 <h1 align="center">¡Hola! 👋 Soy Maximiliano</h1>
 
 <h3 align="center">
-  💻 Estudiante de Ingeniería en Sistemas | 🖥️ Área de informática
+  Estudiante de Ingeniería en Sistemas | Desarrollo web, SQL y QA
 </h3>
 
 <p align="center">
-  Apasionado por la tecnología y el funcionamiento de los sistemas.
-  Me desarrollo dentro del área de informática, abarcando distintas ramas como IT,
-  desarrollo de software y calidad de software (QA).
+  🇬🇹 Guatemala · En formación hacia la seguridad de aplicaciones (AppSec)
 </p>
 
----
+## 👨‍💻 Sobre mí
 
-<h2>👨‍💻 Sobre mí</h2>
+Soy estudiante de Ingeniería en Sistemas en la Universidad Mariano Gálvez.
+Me gusta entender cómo funcionan los sistemas y crear aplicaciones que resuelvan
+problemas concretos, como llevar el control de productos, inventario y ventas.
 
-<ul>
-  <li>🎓 Estudiante de <strong>Ingeniería en Sistemas</strong>.</li>
-  <li>🖥️ Enfocado en el área de <strong>informática</strong> y sus diferentes ramas.</li>
-  <li>🧪 Interés en <strong>testing y calidad de software (QA)</strong>.</li>
-  <li>💻 Conocimientos en <strong>desarrollo web</strong> como herramienta de aprendizaje.</li>
-  <li>🐍 Aprendiendo <strong>Python y Django</strong> para desarrollar sistemas web.</li>
-  <li>🗄️ Trabajo con <strong>bases de datos</strong> y consultas SQL.</li>
-  <li>📚 En constante aprendizaje y crecimiento profesional.</li>
-</ul>
+Mi experiencia práctica se centra en desarrollo web y bases de datos.
+También me interesa la calidad del software: entender qué debería hacer un
+sistema, comprobar su comportamiento y documentar los problemas que encuentre.
 
----
+## 💡 Lo que sé hacer
 
-<h2>🛠️ Tecnologías y herramientas</h2>
+- Desarrollar aplicaciones web con **PHP y Laravel**.
+- Diseñar tablas y relaciones, escribir consultas **SQL** y trabajar con **PostgreSQL**.
+- Implementar funciones de registro y gestión de productos, inventario y ventas.
+- Generar comprobantes y reportes en PDF desde una aplicación web.
+- Usar **Git y GitHub** para llevar el historial de cambios de mis proyectos.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,python,django,react,nextjs,astro,postgres,php,js,html,css,git,github,vscode,linux" alt="Laravel, Python, Django, React, Next.js, Astro, PostgreSQL, PHP, JavaScript, HTML, CSS, Git, GitHub, VS Code y Linux" />
-</p>
+## 📚 Lo que estoy aprendiendo
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-Base%20de%20datos-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-Herramienta%20SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
-  <img src="https://img.shields.io/badge/Django-Framework%20Web-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/QA-Inter%C3%A9s-6A1B9A?style=for-the-badge" alt="QA" />
-  <img src="https://img.shields.io/badge/Inform%C3%A1tica-Multidisciplinaria-0A66C2?style=for-the-badge" alt="Informática" />
-</p>
+- **Python y Django:** crear aplicaciones web conectadas a bases de datos.
+- **Next.js:** ampliar mis conocimientos de desarrollo web con React.
+- **QA y testing:** diseñar casos de prueba, registrar resultados y documentar errores.
+- **Seguridad web:** entender cómo se protege el inicio de sesión, cómo se verifican
+  los permisos de cada rol y cómo se manejan los datos sensibles.
 
----
+## 🛠️ Tecnologías y herramientas
 
-<h2>📌 Enfoque actual</h2>
+**Con las que he trabajado**
 
 <p>
-  Actualmente estoy fortaleciendo mis habilidades dentro del área de
-  <strong>informática</strong>, trabajando con bases de datos, desarrollo web,
-  fundamentos de sistemas y calidad de software.
+  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,html,css,js,react,astro" alt="PHP, Laravel, PostgreSQL, MySQL, HTML, CSS, JavaScript, React y Astro" />
 </p>
+
+**Las que utilizo para desarrollar**
 
 <p>
-  También estoy aprendiendo <strong>Python y Django</strong> para crear sistemas web
-  seguros, estables y conectados a bases de datos.
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code y Linux" />
 </p>
+
+**Las que estoy aprendiendo**
 
 <p>
-  Mi objetivo es comprender cómo funcionan las distintas áreas de IT,
-  desarrollo y QA, para tener una visión integral del software y los sistemas.
+  <img src="https://skillicons.dev/icons?i=python,django,nextjs" alt="Python, Django y Next.js" />
 </p>
 
----
+## 💼 Proyectos
 
-<h2>🚀 Actualmente</h2>
+### 🛒 Sistema web de ventas e inventario (POS)
 
-<ul>
-  <li>📚 Estudiando Ingeniería en Sistemas.</li>
-  <li>🐍 Aprendiendo Python y Django para desarrollar sistemas web.</li>
-  <li>🖥️ Explorando distintas áreas de la informática, como IT, desarrollo y QA.</li>
-  <li>🗄️ Mejorando mis habilidades en SQL, PostgreSQL y bases de datos.</li>
-  <li>💻 Creando proyectos para comprender cómo funcionan los sistemas.</li>
-  <li>🧪 Fortaleciendo conocimientos en testing y calidad de software.</li>
-</ul>
+Proyecto desarrollado con **Laravel y PostgreSQL** para gestionar productos,
+categorías, inventario y ventas. Incluye validación de existencias, actualización
+de stock al registrar una venta y generación de comprobantes, cierres diarios
+y reportes en PDF.
 
----
+### 🗄️ Proyectos académicos con bases de datos
 
-<h2>💼 Proyectos</h2>
+Prácticas de diseño de tablas, relaciones y consultas SQL. He trabajado con
+PostgreSQL, MySQL, SQL Server y Oracle en distintos ejercicios y proyectos.
 
-<ul>
-  <li>
-    🛒 <strong>Sistema web POS:</strong>
-    gestión de productos, categorías, inventario, ventas, usuarios,
-    cierres diarios y reportes administrativos.
-  </li>
-  <li>
-    🗄️ <strong>Proyectos con bases de datos:</strong>
-    diseño de tablas, relaciones, consultas SQL y administración de datos.
-  </li>
-  <li>
-    🌐 <strong>Aplicaciones web:</strong>
-    proyectos desarrollados con Laravel, Astro, React, Python y Django.
-  </li>
-</ul>
+## 🎯 Mi camino hacia AppSec
 
----
+Mi meta es especializarme en **seguridad de aplicaciones (AppSec)**. Quiero
+aprovechar mi base en desarrollo web y bases de datos, junto con lo que aprendo
+en QA y auditoría de sistemas, para entender cómo se construye y se verifica
+una aplicación segura.
 
-<h2>🎯 Objetivo</h2>
+Mi siguiente paso es practicar **seguridad web y de APIs** en mis propios
+proyectos. Por ejemplo, quiero comprobar que el servidor de mi POS rechace
+una acción reservada al administrador cuando la solicita un cajero, incluso
+si esa opción ya está oculta en la pantalla.
 
-<p>
-  Desarrollarme profesionalmente dentro del área de
-  <strong>informática</strong>, adquiriendo experiencia en diferentes ramas
-  y participando en proyectos reales.
-</p>
+## 🤝 Oportunidades
 
-<p>
-  Busco seguir aprendiendo sobre desarrollo de software, bases de datos,
-  soporte IT y calidad de software, con el objetivo de aportar soluciones
-  tecnológicas eficientes y de calidad.
-</p>
+Estoy abierto a oportunidades en **informática, desarrollo web y QA** donde
+pueda aportar lo que ya sé y seguir desarrollando mis habilidades en seguridad
+de aplicaciones.
 
----
-
-<p align="center">
-  Gracias por visitar mi perfil.
-</p>
+<p align="center">Gracias por visitar mi perfil. 👋</p>
