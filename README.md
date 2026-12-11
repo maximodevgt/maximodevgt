@@ -29,7 +29,7 @@
 <h2>🛠️ Tecnologías y herramientas</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,python,django,react,astro,postgres,php,js,html,css,git,github,vscode,linux" alt="Tecnologías y herramientas" />
+  <img src="https://skillicons.dev/icons?i=laravel,python,django,react,nextjs,astro,postgres,php,js,html,css,git,github,vscode,linux" alt="Laravel, Python, Django, React, Next.js, Astro, PostgreSQL, PHP, JavaScript, HTML, CSS, Git, GitHub, VS Code y Linux" />
 </p>
 
 <p align="center">
