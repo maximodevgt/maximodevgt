@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  🇬🇹 Guatemala · En formación hacia la seguridad de aplicaciones (AppSec)
+  🇬🇹En formación hacia la seguridad de aplicaciones (AppSec)
 </p>
 
 ## 👨‍💻 Sobre mí
