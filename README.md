@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  🇬🇹En formación hacia la seguridad de aplicaciones (AppSec)
+  🇬🇹 En formación hacia la seguridad de aplicaciones (AppSec)
 </p>
 
 ## 👨‍💻 Sobre mí
@@ -21,25 +21,30 @@ sistema, comprobar su comportamiento y documentar los problemas que encuentre.
 ## 💡 Lo que sé hacer
 
 - Desarrollar aplicaciones web con **PHP y Laravel**.
+- Construir APIs backend con **NestJS (Node + TypeScript)** y **Prisma**.
 - Diseñar tablas y relaciones, escribir consultas **SQL** y trabajar con **PostgreSQL**.
 - Implementar funciones de registro y gestión de productos, inventario y ventas.
-- Generar comprobantes y reportes en PDF desde una aplicación web.
+- Modelar reglas de negocio en la base de datos (constraints, triggers, transacciones con bloqueos).
+- Generar comprobantes y reportes en PDF y Excel desde una aplicación web.
 - Usar **Git y GitHub** para llevar el historial de cambios de mis proyectos.
 
 ## 📚 Lo que estoy aprendiendo
 
-- **Python y Django:** crear aplicaciones web conectadas a bases de datos.
+- **NestJS y TypeScript:** construir APIs backend seguras, con módulos, servicios,
+  guards y validación de datos.
 - **Next.js:** ampliar mis conocimientos de desarrollo web con React.
-- **QA y testing:** diseñar casos de prueba, registrar resultados y documentar errores.
-- **Seguridad web:** entender cómo se protege el inicio de sesión, cómo se verifican
-  los permisos de cada rol y cómo se manejan los datos sensibles.
+- **Python y Django:** crear aplicaciones web conectadas a bases de datos.
+- **QA y testing:** diseñar casos de prueba, pruebas end-to-end, registrar resultados
+  y documentar errores.
+- **Seguridad web y de APIs:** inicio de sesión con JWT y refresh tokens, verificación
+  de permisos por rol en el servidor, y manejo de datos sensibles.
 
 ## 🛠️ Tecnologías y herramientas
 
 **Con las que he trabajado**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,html,css,js,react,astro" alt="PHP, Laravel, PostgreSQL, MySQL, HTML, CSS, JavaScript, React y Astro" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,html,css,js,ts,react,astro" alt="PHP, Laravel, PostgreSQL, MySQL, HTML, CSS, JavaScript, TypeScript, React y Astro" />
 </p>
 
 **Las que utilizo para desarrollar**
@@ -51,12 +56,21 @@ sistema, comprobar su comportamiento y documentar los problemas que encuentre.
 **Las que estoy aprendiendo**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,nextjs" alt="Python, Django y Next.js" />
+  <img src="https://skillicons.dev/icons?i=nestjs,nextjs,python,django" alt="NestJS, Next.js, Python y Django" />
 </p>
 
 ## 💼 Proyectos
 
-### 🛒 Sistema web de ventas e inventario (POS)
+### 🛒 Sistema de punto de venta (POS) — versión NestJS + React
+
+Reescritura de un POS completo con **NestJS, TypeScript, Prisma y PostgreSQL** en el
+backend, y **Next.js (React)** en el frontend. Incluye autenticación con JWT y refresh
+tokens con rotación, roles y permisos verificados en el servidor, ventas con control de
+stock bajo transacciones con bloqueos, apartados con abonos, clientes con saldo a favor,
+comisiones, gastos, cuadre de caja y reportes exportables a PDF y Excel. Cada acción
+sensible queda registrada para trazabilidad (quién hizo qué y cuándo).
+
+### 🛒 Sistema web de ventas e inventario (POS) — Laravel
 
 Proyecto desarrollado con **Laravel y PostgreSQL** para gestionar productos,
 categorías, inventario y ventas. Incluye validación de existencias, actualización
@@ -75,10 +89,12 @@ aprovechar mi base en desarrollo web y bases de datos, junto con lo que aprendo
 en QA y auditoría de sistemas, para entender cómo se construye y se verifica
 una aplicación segura.
 
-Mi siguiente paso es practicar **seguridad web y de APIs** en mis propios
-proyectos. Por ejemplo, quiero comprobar que el servidor de mi POS rechace
-una acción reservada al administrador cuando la solicita un cajero, incluso
-si esa opción ya está oculta en la pantalla.
+Lo estoy practicando en mis propios proyectos. Por ejemplo, en mi POS el servidor
+rechaza una acción reservada al administrador aunque la solicite un cajero, incluso
+si esa opción ya está oculta en la pantalla: la seguridad real está en el backend,
+no en la interfaz. También trabajo la autenticación con JWT y refresh tokens, la
+detección de reuso de tokens, el no exponer datos sensibles según el rol, y el
+registro de cada acción para poder auditarla después.
 
 ## 🤝 Oportunidades
 
